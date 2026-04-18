@@ -55,7 +55,6 @@ Recent:
 
 - 🌐 [manoj.sh](https://manoj.sh)
 - 💼 [linkedin.com/in/developermanoj](https://www.linkedin.com/in/developermanoj/)
-- ✉️  genaimanoj@gmail.com
 
 Always happy to connect with people working on similar problems.
 
